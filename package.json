@@ -1,0 +1,20 @@
+{
+  "name": "one-pair-two-outer-residue-cover",
+  "version": "0.1.0",
+  "description": "Exact uniform residue coverage for one overlap pair and two independent outer moduli",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE",
+    "test/residue-cover.test.js"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
